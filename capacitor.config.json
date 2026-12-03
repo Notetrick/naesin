@@ -1,0 +1,8 @@
+{
+  "appId": "com.science2.naesinmaster",
+  "appName": "통합과학2 내신 마스터",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  }
+}

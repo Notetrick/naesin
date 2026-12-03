@@ -1,0 +1,6 @@
+{
+  "name": "통합과학2 내신 마스터 (7~11강)",
+  "description": "고등학교 통합과학2 생태계 평형과 감염병·미래과학(7~11강) 내신 1등급 대비 심화 개념 노트, 인터랙티브 시뮬레이터, 실전·서술형 문제집",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
